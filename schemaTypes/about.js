@@ -14,6 +14,22 @@ export default {
       type: 'string',
     },
     {
+      name: 'backgroundImage',
+      title: 'Background Image',
+      type: 'image',
+      description: 'Background photograph displayed on the About page.',
+      options: {
+        hotspot: true,
+      },
+      fields: [
+        {
+          name: 'alt',
+          title: 'Alternative Text',
+          type: 'string',
+        },
+      ],
+    },
+    {
       name: 'content',
       title: 'Content',
       type: 'array',
